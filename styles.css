@@ -1,0 +1,106 @@
+@font-face {
+    font-family: 'Voga';
+    src: url('./fonts/Voga-Bold.woff2') format('woff2');
+    font-weight: bold;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Apricot-Regular';
+    src: url('./fonts/Apricot-BF650c4a6357ce1.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Glacial-Indifference';
+    src: url('./fonts/GlacialIndifference-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+@media (max-width: 768px){
+    .main-container{
+        flex-direction: column;
+        width: 100vw;
+        max-width: 100%;
+    }
+    .left-panel, .right-panel{
+        width: 100%;
+    }
+    .left-panel{
+        min-height: 50vh;
+    }
+    .name-block, .line{
+        text-align: center;
+        width: 100%;
+    }
+    .line{
+        margin-top: 1rem;
+    }
+    .right-panel{
+        background-image: url('./images/laptop.PNG');
+        min-height: 50vh;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+    .right-panel img{
+        display: none;   
+    }
+    .voga-font{
+        font-size: 2.5rem;
+    }
+    .apricot-font{
+        font-size: 1.8rem;
+    }
+    .lead{
+        font-size: 1.2rem;
+    }  
+}
+
+
+.main-container{
+    display: flex;
+    width: 100%;
+    min-height: 45vh;
+}
+.left-panel, .right-panel{
+    width: 50%;
+    
+}
+.left-panel{
+    background-color: #cbddd1;
+    padding: 5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.right-panel img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.voga-font{
+    font-family: 'Voga', serif;
+    font-weight: bold;
+    font-size: 6rem;
+    letter-spacing: 0.1em;
+    color: #152a2e;
+
+}
+.apricot-font {
+    font-family: 'Apricot-Regular', cursive;
+    font-size: 4rem;
+    letter-spacing: 0.1em;
+    color: #152a2e;
+    padding-bottom: 30px;
+}
+.underline-letter{
+    text-decoration: underline;
+}
+.lead {
+    font-family: 'Glacial-Indifference', sans-serif;
+    font-size: 2rem;
+    color: #152a2e;
+}
+
